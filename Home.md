@@ -1,4 +1,4 @@
-Маленькая программка, созданная мною за несколько часов, позволяет увидеть как быстро и легко можно создать интерфейс программы при помощи WPF. Использована перегрузка контролов и рисование Visuals.
+It is just a small example of how to create WPF graphics.
 
 ![1](https://googledrive.com/host/0B4Q3U97fHTqINzFfajF6U21tQTQ/img/SinShape1.jpg)
 
